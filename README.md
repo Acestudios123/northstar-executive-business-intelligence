@@ -171,8 +171,16 @@ Relationships were established using Region and Order ID to support analysis acr
 \- Data preparation and modeling
 
 
+## Dashboard Previews
 
-**Author**
+### Executive Overview
+![Executive Overview](04%20-%20Documentation/01%20-%20Dashboard%20Screenshots/01%20-%20Executive%20Overview.png)
+
+### Sales Performance Analysis
+![Sales Performance Analysis](04%20-%20Documentation/01%20-%20Dashboard%20Screenshots/02%20-%20Sales%20Performance%20Analysis.png)
+
+### Detailed Performance
+![Detailed Performance](04%20-%20Documentation/01%20-%20Dashboard%20Screenshots/03%20-%20Detailed%20Performance.png)
 
 Created as part of a professional data analytics portfolio to demonstrate business intelligence, data modeling, data preparation, and analytical reporting skills.
 
